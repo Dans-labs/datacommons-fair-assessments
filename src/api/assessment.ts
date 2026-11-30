@@ -88,8 +88,9 @@ export type AssessmentResult = {
   profile_ref: string;
   error: any;
   guidance: Guidance[];
-  scored: Scores;
+  scored: Scores | null;
   scores: Scores;
+  score_method?: "assessor" | "cell_average";
   cells: DetailedScores;
 };
 export type JsonWithFileName = { fileName: string; metadata: Record<string, unknown> };
