@@ -292,7 +292,11 @@ export function AssessmentResult({
                 total: Object.keys(result.cells).length,
               })}
             </span>
-            <span>{Math.round(result.scores.overall || 0)}%</span>
+            <span className="text-right">
+              {result.scores.overall ?? 0}%
+              {result.score_method &&
+                ` · ${result.score_method === "assessor" ? m.scoreMethodAssessor() : m.scoreMethodCellAverage()}`}
+            </span>
           </div>
           <div className="h-1.5 w-full rounded-full bg-slate-100 dark:bg-slate-700 overflow-hidden">
             <div
@@ -307,9 +311,12 @@ export function AssessmentResult({
             <div
               key={dim.key}
               title={dim.full}
-              className={`rounded-lg border px-2 py-2 text-center ${statusStyle(scoreToStatus(result.scores[dim.key])).badge}`}
+              className={`rounded-lg border px-0.5 py-2 text-center ${statusStyle(scoreToStatus(result.scores[dim.key])).badge}`}
             >
               <div className="text-lg font-black leading-none">{dim.label}</div>
+              <div className="text-[10px] font-semibold mt-1">
+                {result.scores[dim.key] == null ? "–" : `${result.scores[dim.key]}%`}
+              </div>
               <div className="text-[10px] font-medium uppercase tracking-wide opacity-80 mt-1 truncate">
                 {dim.full}
               </div>

@@ -47,6 +47,8 @@
   "hideDetails": "Hide details",
   "profile": "Profile: {profile}",
   "passedCriteriaCount": "{passCount} of {total} criteria passed",
+  "scoreMethodAssessor": "Assessor's own score",
+  "scoreMethodCellAverage": "Average of criteria",
   "themeSystem": "System",
   "themeLight": "Light",
   "themeDark": "Dark",
