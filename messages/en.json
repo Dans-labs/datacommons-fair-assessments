@@ -28,7 +28,18 @@
   ],
   "assessorsLoadError": "Failed to load assessor options: {error}",
   "runningAssessment": "Running {name}...",
-  "assessmentDate": "Assessed on: {date}",
+  "assessmentDate": [
+    {
+      "declarations": [
+        "input date",
+        "local assessedAt = date: datetime year=numeric month=short day=numeric hour=numeric minute=numeric timeZoneName=shortOffset"
+      ],
+      "selectors": [],
+      "match": {
+        "": "Assessed {assessedAt}"
+      }
+    }
+  ],
   "loading": "Loading...",
   "findable": "Findable",
   "accessible": "Accessible",

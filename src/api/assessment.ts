@@ -65,6 +65,7 @@ export type AssessmentResult = {
   status: AssessmentStatus;
   overall: AssessmentPass;
   assessor_version: string;
+  assessed_at?: string;
   f: AssessmentPass;
   a: AssessmentPass;
   i: AssessmentPass;
