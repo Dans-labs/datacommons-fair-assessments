@@ -515,7 +515,7 @@ export function AssessmentResults({
                       result={result}
                       completed={data.status === "completed"}
                       id={id}
-                      date={data.completed_at}
+                      date={result.assessed_at}
                     />
                   ) : (
                     <AssessmentPlaceholder
